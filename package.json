@@ -4,9 +4,9 @@
   "private": true,
   "description": "Nexagen Solution static company website",
   "scripts": {
-    "dev": "node tools/serve.mjs",
-    "start": "node tools/serve.mjs",
-    "build": "node tools/build.mjs",
+    "dev": "node init && node tools/serve.mjs",
+    "start": "node init && node tools/serve.mjs",
+    "build": "node init && node tools/build.mjs",
     "check": "node --check script.js && node --check content.js",
     "test": "node qa/check-top-clients.cjs"
   },

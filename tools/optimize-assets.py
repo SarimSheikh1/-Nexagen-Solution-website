@@ -1,4 +1,9 @@
 """Optional asset optimization. Requires Pillow; originals and main logo are untouched."""
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from pathlib import Path
 from urllib.parse import unquote
 from hashlib import sha256
